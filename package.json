@@ -18,7 +18,7 @@
   "packageManager": "pnpm@12.14.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/air-lab/eslint-config.git"
+    "url": "git+https://github.com/air-lab/eslint-config.git"
   },
   "homepage": "https://github.com/air-lab/eslint-config#readme",
   "bugs": {
