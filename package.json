@@ -3,6 +3,28 @@
   "version": "2.2.7",
   "description": "Eslint Config",
   "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./stylelint": {
+      "types": "./stylelint.d.ts",
+      "default": "./stylelint.js"
+    },
+    "./stylelint.js": {
+      "types": "./stylelint.d.ts",
+      "default": "./stylelint.js"
+    },
+    "./postcss": {
+      "types": "./postcss.d.ts",
+      "default": "./postcss.js"
+    },
+    "./postcss.js": {
+      "types": "./postcss.d.ts",
+      "default": "./postcss.js"
+    },
+    "./ts": "./ts/index.mjs",
+    "./vue": "./vue/index.mjs",
+    "./package.json": "./package.json"
+  },
   "keywords": [
     "eslint",
     "stylelint",
@@ -32,36 +54,35 @@
     "postcss": ">=8"
   },
   "optionalDependencies": {
-    "postcss-html": "^2.0.0"
+    "postcss-html": "^2.0.1"
   },
   "dependencies": {
-    "@csstools/postcss-logical-viewport-units": "^4.0.3",
+    "@csstools/postcss-logical-viewport-units": "^4.0.5",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "autoprefixer": "^10.6.1",
-    "eslint": "^10.13.0",
-    "eslint-plugin-vue": "^10.11.1",
-    "globals": "^17.13.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
     "jiti": "^2.7.0",
-    "postcss": "^8.5.31",
+    "postcss": "^8.5.34",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-gap-properties": "^7.0.0",
-    "postcss-html": "^2.0.0",
     "postcss-input-range": "^6.0.0",
     "postcss-place": "^11.0.1",
-    "postcss-preset-env": "^11.6.1",
+    "postcss-preset-env": "^11.6.3",
     "postcss-pxtorem": "^6.1.0",
     "postcss-scrollbar": "^0.5.1",
     "postcss-scss": "^4.0.9",
     "postcss-syntax": "^0.36.2",
-    "sass-embedded": "^1.105.2",
-    "stylelint": "^17.16.0",
-    "stylelint-config-standard": "^40.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "sass-embedded": "^1.108.2",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-config-standard-vue": "^2.0.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.2",
-    "vue-eslint-parser": "^10.4.1"
+    "typescript-eslint": "^8.74.0",
+    "vue-eslint-parser": "^10.5.1"
   }
 }
