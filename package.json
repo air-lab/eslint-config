@@ -1,6 +1,6 @@
 {
   "name": "@air-lab/eslint-config",
-  "version": "2.2.7",
+  "version": "3.0.0",
   "description": "Eslint Config",
   "main": "index.mjs",
   "exports": {
